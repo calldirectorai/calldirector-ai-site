@@ -11,19 +11,22 @@
 - Languages: English, Spanish, French and more
 - Free Phone System Check (private one-page report within 48 hours): https://calldirector.ai/audit/
 
-## Plans and pricing
+## Plan and pricing
 
-All plans are month-to-month with 30 days' notice to cancel. No long-term contract.
+One plan for local businesses: [Website + 24/7 AI Receptionist + Google Reviews](https://calldirector.ai/start/), $297/month, no setup fee.
 
-- [Vera Front Desk](https://calldirector.ai/vera/): $197/month + $299 one-time setup. 200 AI call minutes and 500 texts a month. 24/7 call answering, caller details read back, call recording with summary and rating, text and email alerts, urgent calls transferred to a person.
-- [Vera + Follow-Up](https://calldirector.ai/pricing/): $347/month + $499 one-time setup. 500 AI call minutes and 1,000 texts a month. Adds missed-call text back, new-lead SMS and email follow-up, booking links by text, review requests and a monthly results report.
-- [AI Growth System](https://calldirector.ai/ai-growth-system/): from $497/month + implementation from $2,500, scoped to the business. 750 AI call minutes and 1,500 texts a month. Adds an AI-powered website and landing pages, AI web chat, CRM automation and booking, estimate follow-up, customer reactivation, hosting and ongoing optimization. Founding offer: $1,500 implementation for the first 5 qualified DMV businesses.
-- Usage over the allowance: $0.40 to $0.45 per extra minute, $0.05 per extra text, with a usage report.
-- Vera Front Desk and Vera + Follow-Up go live within 5 business days of getting what we need from the business, or the setup fee is refunded.
+- Website: up to 5 pages, built for phones, readable by Google and ChatGPT, contact form with spam protection, hosting and 2 small edits a month. Businesses that already have a website keep it at the same price.
+- AI receptionist (Vera): answers every call 24/7, answers questions and books into the business calendar (Google Calendar, Outlook, Calendly or cal.com), passes callers to the owner or takes a message, and sends a summary of every call. 300 call minutes a month.
+- Google reviews: a review request plus one reminder after each visit or job, with unhappy customers routed privately first. 300 texts a month.
+- Monthly report: calls answered, bookings and reviews.
+- Terms: starts with 60 days, then month-to-month with 30 days' notice. Live within 5 business days of receiving the onboarding form, or the payment is refunded.
+- At cost: a new phone number (about $1.15 a month), a domain (about $20 a year), carrier texting registration and usage over the allowance (with a usage report).
+- [AI Growth System](https://calldirector.ai/ai-growth-system/): custom pricing for businesses with more than one location, extra lines or calendars, or software integrations.
 
 ## Pages
 
 - [Home](https://calldirector.ai/)
+- [Start: the $297/month plan](https://calldirector.ai/start/)
 - [How It Works](https://calldirector.ai/how/)
 - [Solutions](https://calldirector.ai/solutions/)
 - [Vera, the AI receptionist](https://calldirector.ai/vera/)

@@ -1344,3 +1344,13 @@ a.tile:hover{border-color:var(--accent)}
 
 /* Button rows outside the home hero and CTA bands (page heroes on Pricing, About, How, Industries, Solutions): keep a gap between buttons, including when they stack full-width on phones */
 .btns{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+
+/* FAQ accordion (all pages) */
+.faq details.q{padding:18px 0;border-bottom:1px solid var(--border)}
+.faq details.q:last-child{border-bottom:0}
+.faq details.q summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:var(--display);font-weight:700;font-size:21px;line-height:1.3}
+.faq details.q summary::-webkit-details-marker{display:none}
+.faq details.q summary::after{content:"+";flex:none;font-size:26px;font-weight:600;line-height:1;color:var(--accent)}
+.faq details.q[open] summary::after{content:"\2212"}
+.faq details.q summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.faq details.q p{margin-top:10px}

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
-<link rel="stylesheet" href="../styles.css?v=20261113a">
+<link rel="stylesheet" href="../styles.css?v=faq1">
 
 <link rel="canonical" href="https://calldirector.ai/ai-growth-system/">
 
@@ -124,11 +124,11 @@
   <div class="sec sec-alt" style="padding:48px 0"><div class="wrap">
     <h2 style="margin-bottom:24px">Growth System Questions</h2>
     <div class="faq">
-      <div class="q"><h3>Who is the AI Growth System for?</h3><p class="muted">Service businesses that need more than a front desk: lead capture, routing, follow-up, booking, and the workflows that keep opportunities moving.</p></div>
-      <div class="q"><h3>Do I need the full Growth System to get started?</h3><p class="muted">No. Most businesses start with our <a class="link" href="../start/">$297/month plan</a>: a website, a 24/7 AI receptionist and Google review requests. You can add more later.</p></div>
-      <div class="q"><h3>Why is the Growth System custom priced?</h3><p class="muted">Final scope and pricing depend on call volume, integrations, and the workflows selected, so we quote it once we know what your business needs.</p></div>
-      <div class="q"><h3>How long does it take to go live?</h3><p class="muted">It depends on what we connect and whether you need a new website. Already have a site you like? We keep it and build around it. We set your go-live date when we scope the system and confirm it in writing before work begins. Need to be live sooner? Our <a class="link" href="../start/">$297/month plan</a> is live in 5 business days.</p></div>
-      <div class="q"><h3>Is there a long-term contract?</h3><p class="muted">No. The one-time implementation fee covers building and launching your system. After that, it runs month-to-month with 30 days&rsquo; notice to cancel.</p></div>
+      <details class="q"><summary>Who is the AI Growth System for?</summary><p class="muted">Service businesses that need more than a front desk: lead capture, routing, follow-up, booking, and the workflows that keep opportunities moving.</p></details>
+      <details class="q"><summary>Do I need the full Growth System to get started?</summary><p class="muted">No. Most businesses start with our <a class="link" href="../start/">$297/month plan</a>: a website, a 24/7 AI receptionist and Google review requests. You can add more later.</p></details>
+      <details class="q"><summary>Why is the Growth System custom priced?</summary><p class="muted">Final scope and pricing depend on call volume, integrations, and the workflows selected, so we quote it once we know what your business needs.</p></details>
+      <details class="q"><summary>How long does it take to go live?</summary><p class="muted">It depends on what we connect and whether you need a new website. Already have a site you like? We keep it and build around it. We set your go-live date when we scope the system and confirm it in writing before work begins. Need to be live sooner? Our <a class="link" href="../start/">$297/month plan</a> is live in 5 business days.</p></details>
+      <details class="q"><summary>Is there a long-term contract?</summary><p class="muted">No. The one-time implementation fee covers building and launching your system. After that, it runs month-to-month with 30 days&rsquo; notice to cancel.</p></details>
     </div>
   </div></div>
 
@@ -221,7 +221,7 @@
 
   /* FAQ */
   document.querySelectorAll('[data-faq]').forEach(function (box) {
-    box.innerHTML = FAQ.map(function (f) { return '<div class="q"><h3>' + esc(f[0]) + '</h3><p class="muted">' + esc(f[1]) + '</p></div>'; }).join('');
+    box.innerHTML = FAQ.map(function (f) { return '<details class="q"><summary>' + esc(f[0]) + '</summary><p class="muted">' + esc(f[1]) + '</p></details>'; }).join('');
   });
 
   /* proof: real testimonials/case studies, else the founding-client message */

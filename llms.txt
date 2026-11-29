@@ -35,6 +35,7 @@ One plan for local businesses: [Website + 24/7 AI Receptionist + Google Reviews]
 - [Specialty contractors](https://calldirector.ai/contractors/)
 - [Therapists & Counselors: AI receptionist, website and reminders for $297/month](https://calldirector.ai/therapists/)
 - [Tax Preparers: AI receptionist, website and reviews for $297/month](https://calldirector.ai/tax-preparers/)
+- [Home Services (plumbers, electricians, roofers, cleaners): AI receptionist, website and reviews for $297/month](https://calldirector.ai/home-services/)
 - [HVAC & Home Services: AI receptionist, website and reviews for $297/month](https://calldirector.ai/hvac/)
 - [Salons, Spas & Braiders: AI receptionist, website and reviews for $297/month](https://calldirector.ai/salons/)
 - [Auto Repair Shops: AI receptionist, website and reviews for $297/month](https://calldirector.ai/auto-repair/)

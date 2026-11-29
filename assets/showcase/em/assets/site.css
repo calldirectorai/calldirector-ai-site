@@ -120,5 +120,5 @@ img{height:auto}
 .hero .bg{filter:saturate(.9) brightness(1.15)}
 .info .ico{flex-shrink:0}
 .hero-split .bg{left:auto;width:56%;filter:none;background-position:center 40%}
-.hero-split .bg::after{background:linear-gradient(90deg,#0F172A 0%,rgba(15,23,42,.6) 20%,rgba(15,23,42,0) 45%)}
+.hero-split .bg::after{background:linear-gradient(90deg,#0F172A 0%,rgba(15,23,42,.7) 25%,rgba(15,23,42,0) 50%)}
 @media(max-width:900px){.hero-split .bg{width:100%}.hero-split .bg::after{background:rgba(15,23,42,.8)}}

@@ -1,6 +1,6 @@
 # CallDirector AI
 
-> CallDirector AI (CallDirector AI, LLC) builds and manages AI receptionist, lead follow-up and booking systems for service businesses in Washington DC, Maryland and Virginia. Vera, the AI receptionist, answers calls 24/7, collects and reads back caller details, alerts the team, transfers urgent calls and starts follow-up. Founded by Rodrigue Dossouvi, a phone-system engineer with more than 22 years in telecom.
+> CallDirector AI (CallDirector AI, LLC) is an AI receptionist company based in Germantown, Maryland. It sets up and manages AI receptionists for local service businesses in Maryland, Washington DC and Northern Virginia. Vera, the AI receptionist, answers calls 24/7, collects and reads back caller details, alerts the team, transfers urgent calls and starts follow-up. Founded by Rodrigue Dossouvi, a phone-system engineer with more than 22 years in telecom.
 
 ## Contact
 
@@ -13,10 +13,10 @@
 
 ## Plan and pricing
 
-One plan for local businesses: [Website + 24/7 AI Receptionist + Google Reviews](https://calldirector.ai/start/), $297/month, no setup fee.
+One plan for local businesses: [24/7 AI Receptionist, with website and Google reviews included](https://calldirector.ai/start/), $297/month, no setup fee.
 
-- Website: up to 5 pages, built for phones, readable by Google and ChatGPT, contact form with spam protection, hosting and 2 small edits a month. Businesses that already have a website keep it at the same price.
 - AI receptionist (Vera): answers every call 24/7, answers questions and books into the business calendar (Google Calendar, Outlook, Calendly or cal.com), passes callers to the owner or takes a message, and sends a summary of every call. 300 call minutes a month.
+- Website: up to 5 pages, built for phones, readable by Google and ChatGPT, contact form with spam protection, hosting and 2 small edits a month. Businesses that already have a website keep it at the same price.
 - Google reviews: a review request plus one reminder after each visit or job, with unhappy customers routed privately first. 300 texts a month.
 - Monthly report: calls answered, bookings and reviews.
 - Terms: starts with 60 days, then month-to-month with 30 days' notice. Live within 5 business days of receiving the onboarding form, or the payment is refunded.
@@ -27,21 +27,19 @@ One plan for local businesses: [Website + 24/7 AI Receptionist + Google Reviews]
 
 - [Home](https://calldirector.ai/)
 - [Start: the $297/month plan](https://calldirector.ai/start/)
-- [How It Works](https://calldirector.ai/how/)
-- [Solutions](https://calldirector.ai/solutions/)
-- [Vera, the AI receptionist](https://calldirector.ai/vera/)
+- [Vera, the AI receptionist, and how it works](https://calldirector.ai/vera/)
 - [AI Growth System](https://calldirector.ai/ai-growth-system/)
 - [Industries](https://calldirector.ai/industries/)
 - [Specialty contractors](https://calldirector.ai/contractors/)
-- [Therapists & Counselors: AI receptionist, website and reminders for $297/month](https://calldirector.ai/therapists/)
-- [Tax Preparers: AI receptionist, website and reviews for $297/month](https://calldirector.ai/tax-preparers/)
-- [Home Services (plumbers, electricians, roofers, cleaners): AI receptionist, website and reviews for $297/month](https://calldirector.ai/home-services/)
-- [HVAC & Home Services: AI receptionist, website and reviews for $297/month](https://calldirector.ai/hvac/)
-- [Salons, Spas & Braiders: AI receptionist, website and reviews for $297/month](https://calldirector.ai/salons/)
-- [Auto Repair Shops: AI receptionist, website and reviews for $297/month](https://calldirector.ai/auto-repair/)
-- [Insurance Agencies: AI receptionist, website and reviews for $297/month](https://calldirector.ai/insurance/)
-- [Tag & Title Services: AI receptionist, website and reviews for $297/month](https://calldirector.ai/tag-and-title/)
-- [Pet Care & Dog Daycare: AI receptionist, website and reviews for $297/month](https://calldirector.ai/pet-care/)
+- [Therapists & Counselors: AI receptionist for $297/month, website and reminders included](https://calldirector.ai/therapists/)
+- [Tax Preparers: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/tax-preparers/)
+- [Home Services (plumbers, electricians, roofers, cleaners): AI receptionist for $297/month, website and reviews included](https://calldirector.ai/home-services/)
+- [HVAC & Home Services: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/hvac/)
+- [Salons, Spas & Braiders: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/salons/)
+- [Auto Repair Shops: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/auto-repair/)
+- [Insurance Agencies: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/insurance/)
+- [Tag & Title Services: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/tag-and-title/)
+- [Pet Care & Dog Daycare: AI receptionist for $297/month, website and reviews included](https://calldirector.ai/pet-care/)
 - [Pricing](https://calldirector.ai/pricing/)
 - [About the founder](https://calldirector.ai/about/)
 - [Free Lost Customer Check](https://calldirector.ai/audit/)

@@ -358,12 +358,12 @@
 <p class="lede muted-d" style="max-width:560px">I answer the phone for local businesses, day and night, so they stop losing customers. Press play and I&rsquo;ll walk you through everything I can do for yours. It takes about two minutes.</p>
 <div class="vt-actions">
 <a class="btn btn-primary vt-big" href="tel:+12408521600">Call me now: (240) 852-1600</a>
-<a class="btn vt-big" href="#vt-close" data-scroll="vt-close" style="background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25)">Get my free check</a>
+<button class="btn vt-big" type="button" id="vtAll2" style="background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25)">Play my 2-minute tour</button>
 </div>
 </div>
 <div class="vt-player">
 <div class="vt-avatar" id="vtAvatar"><svg width="64" height="64" aria-hidden="true"><use href="#i-mark"/></svg></div>
-<div><div style="font-family:var(--display);font-weight:700;font-size:22px;color:#fff">Vera&rsquo;s 2-minute tour</div><div class="vt-now" id="vtNow" aria-live="polite">7 short clips, one for each service</div></div>
+<div><div style="font-family:var(--display);font-weight:700;font-size:22px;color:#fff">Vera&rsquo;s 2-minute tour</div><div class="vt-now" id="vtNow" aria-live="polite">8 short clips, one for each service</div></div>
 <button class="btn btn-primary vt-big" id="vtAll" type="button" style="width:100%"><svg width="18" height="18" aria-hidden="true"><use href="#i-play"/></svg><span id="vtAllLbl">Play the full tour</span></button>
 <button class="vt-play" type="button" data-i="0" style="background:transparent;color:#E2E8F0;border-color:rgba(255,255,255,.25)"><span class="vt-pi"><svg width="14" height="14" aria-hidden="true"><use href="#i-play"/></svg></span><span class="vt-lbl">Just the hello</span><span class="vt-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
 </div>
@@ -478,6 +478,7 @@ function play(i,scroll){cur=i;audio.src=CLIPS[i];audio.play().catch(function(){}
  try{if(window.gtag){gtag('event','vera_clip_play',{clip:NAMES[i],ref:ref||'direct'});}}catch(e){}}
 document.querySelectorAll('.vt-play').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-i');tour=false;if(i===cur&&!audio.paused){audio.pause();}else if(i===cur&&audio.paused&&audio.src){audio.play();}else{play(i,false);}lbl();});});
 allBtn.addEventListener('click',function(){if(tour&&!audio.paused){audio.pause();}else if(tour&&audio.paused&&cur>=0){audio.play();}else{tour=true;play(0,false);}lbl();});
+var all2=document.getElementById('vtAll2');if(all2){all2.addEventListener('click',function(){allBtn.click();allBtn.scrollIntoView({behavior:'smooth',block:'center'});});}
 audio.addEventListener('play',lbl);audio.addEventListener('pause',function(){if(!audio.ended){av.classList.remove('talk');}lbl();});
 audio.addEventListener('ended',function(){if(tour&&cur<CLIPS.length-1){play(cur+1,true);}else{tour=false;cur=-1;mark(-1);now.textContent='Thanks for listening! Questions? Call or chat with me anytime.';}lbl();});
 document.addEventListener('click',function(e){var t=e.target.closest?e.target.closest('[data-scroll]'):null;if(!t){return;}e.preventDefault();var el=document.getElementById(t.getAttribute('data-scroll'));if(el){el.scrollIntoView({behavior:'smooth',block:'start'});}});

@@ -23,6 +23,10 @@ One plan for local businesses: [24/7 AI Receptionist, with website and Google re
 - At cost: a new phone number (about $1.15 a month), a domain (about $20 a year), carrier texting registration and usage over the allowance (with a usage report).
 - [AI Growth System](https://calldirector.ai/ai-growth-system/): custom pricing for businesses with more than one location, extra lines or calendars, or software integrations.
 
+## Client results
+
+- A Northern Virginia dog daycare, November 5 to 30, 2026 (first month live): 35 callers answered when the team could not pick up, 15 complete messages taken, 9 of them on a weekend.
+
 ## Pages
 
 - [Home](https://calldirector.ai/)

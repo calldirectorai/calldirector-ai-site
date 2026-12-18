@@ -385,6 +385,7 @@
         </ul>
         <p class="muted-d" style="font-size:16px">After you request it, we'll ask you to email your latest phone bill. We don't record check calls, and your report goes only to you. We only test the phone number and website you give us. Prefer email? <span data-cfg="contactEmail" data-ph="[EMAIL]" style="font-weight:600;color:#fff"><a href="mailto:hello@calldirector.ai" style="text-decoration:underline">hello@calldirector.ai</a></span></p>
       </div>
+      <style>#leadForm .muted{color:#475569}#leadForm .link{color:#6D28D9}#leadForm button[disabled]{opacity:.65;cursor:default}</style>
       <form class="form" id="leadForm" novalidate>
         <h2>Get my free check</h2>
         <div class="fields">
@@ -616,7 +617,7 @@
     var website = f.website.value.trim(); if (website && !/^https?:\/\//i.test(website)) { website = 'https://' + website; }
     var businessPhone = f.businessPhone.value.trim(), testWindow = f.testWindow.value.trim();
     if (!name || !/^\S+@\S+\.\S+$/.test(email) || !website || !businessPhone) { status.textContent = 'Please add your name, a valid email, your business phone number, and your website.'; return; }
-    if (!f.consent.checked) { status.textContent = 'Please tick the consent box so we can test your business and contact you about your audit.'; return; }
+    if (!f.consent.checked) { status.textContent = 'Please tick the consent box so we can test your business and contact you about your free check.'; return; }
     var digits = phone.replace(/\D/g, '');
     var e164 = digits.length === 10 ? '+1' + digits : (digits.length === 11 && digits.charAt(0) === '1' ? '+' + digits : (digits ? '+' + digits : ''));
     var bizDigits = businessPhone.replace(/\D/g, '');
@@ -627,10 +628,12 @@
       status.textContent = 'Thanks, ' + name + '. This preview form is not connected to a lead flow yet, so nothing was sent.';
       return;
     }
-    status.textContent = 'Sending\u2026';
-    fetch(CONFIG.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
-      .then(function (r) { if (!r.ok) { throw new Error('bad status'); } status.textContent = 'Thanks, ' + name + '. Your audit request is in. We\u2019ll confirm the business details and send your private one-page report within 48 hours.'; lastSent = Date.now(); var aw = document.getElementById('afterSubmit'); if (aw) { aw.hidden = false; } try { if (window.gtag) { gtag('event', 'generate_lead', { event_category: 'audit_form', lead_source: attr.label }); } if (window.fbq) { fbq('track', 'Lead'); } } catch (x) {} form.reset(); })
-      .catch(function () { status.innerHTML = 'We couldn\u2019t send your request right now. Please try again, call <a href="tel:+12408521600">(240) 852-1600</a>, or email <a href="mailto:hello@calldirector.ai">hello@calldirector.ai</a>.'; });
+    status.textContent = 'Sending your request. This can take about 10 seconds\u2026';
+    var sendBtn = form.querySelector('button[type=submit]'); sendBtn.disabled = true;
+    fetch(CONFIG.formEndpoint, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+      .then(function (r) { if (!r.ok) { throw new Error('bad status'); } status.textContent = 'Thanks, ' + name + '. Your free check request is in. We\u2019ll confirm the business details and send your private one-page report within 48 hours.'; lastSent = Date.now(); var aw = document.getElementById('afterSubmit'); if (aw) { aw.hidden = false; } try { if (window.gtag) { gtag('event', 'generate_lead', { event_category: 'audit_form', lead_source: attr.label }); } if (window.fbq) { fbq('track', 'Lead'); } } catch (x) {} form.reset(); })
+      .catch(function () { status.innerHTML = 'We couldn\u2019t send your request right now. Please try again, call <a href="tel:+12408521600">(240) 852-1600</a>, or email <a href="mailto:hello@calldirector.ai">hello@calldirector.ai</a>.'; })
+      .then(function () { sendBtn.disabled = false; });
   });
   }
 

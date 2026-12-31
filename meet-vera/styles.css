@@ -259,7 +259,7 @@ a.tile:hover{border-color:var(--accent)}
 
 .mbar{display:none}
 .page:not([hidden]){animation:in .35s ease both}
-@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes in{from{transform:translateY(8px)}to{transform:none}}
 @media (prefers-reduced-motion:reduce){.page:not([hidden]){animation:none}.btn{transition:none}}
 
 @media (max-width:1000px){
@@ -496,7 +496,7 @@ a.tile:hover{border-color:var(--accent)}
 
   .mbar{display:none}
 .page:not([hidden]){animation:in .35s ease both}
-@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes in{from{transform:translateY(8px)}to{transform:none}}
 @media (prefers-reduced-motion:reduce){.page:not([hidden]){animation:none}.btn{transition:none}}
 
 @media (max-width:1000px){

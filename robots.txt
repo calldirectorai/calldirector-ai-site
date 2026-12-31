@@ -1,42 +1,15 @@
+# Search engines and AI assistants are welcome to read this site.
+# One shared rule set: a bot with its own group ignores the * group, so keep every rule here.
+# Private pages use a noindex tag on the page, not a line in this public file.
 User-agent: *
 Allow: /
-Disallow: /founding-25/welcome/
 
-# Search engines and AI assistants are welcome to read this site.
-User-agent: Googlebot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
+# AI training crawlers (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended): allowed, same as before.
+# Owner decision, separate from search. To opt out of training only, replace this note with:
+#   User-agent: GPTBot
+#   User-agent: ClaudeBot
+#   User-agent: Google-Extended
+#   User-agent: Applebot-Extended
+#   Disallow: /
 
 Sitemap: https://calldirector.ai/sitemap.xml
